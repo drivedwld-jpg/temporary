@@ -1,0 +1,43 @@
+08:27:54[Scripting][verbose]-Plugin Discovered [Timeless And Classics Guns BP] PackId [a52f3487-c23d-488c-b2cf-46be56186b9e_1.3.2] ModuleId [b7055392-4154-4aa8-813f-afa6291f1055]
+08:27:54[Scripting][verbose]-Plugin [Timeless And Classics Guns BP] - promoted [@minecraft/server-ui-bindings] from [2.1.0] to [2.4.0] requested by [@minecraft/server-ui - 2.1.0].
+08:27:54[Scripting][verbose]-Plugin [Timeless And Classics Guns BP] - promoted [@minecraft/server] from [2.9.0] to [2.12.0] requested by [Timeless And Classics Guns BP - 1.0.0].
+08:27:54[Scripting][verbose]-Plugin [Timeless And Classics Guns BP] - promoted [@minecraft/server] from [2.0.0] to [2.12.0] requested by [@minecraft/server-ui-bindings - 2.4.0].
+08:27:54[Scripting][verbose]-Plugin [Timeless And Classics Guns BP] - promoted [@minecraft/server] from [2.0.0] to [2.12.0] requested by [@minecraft/server-ui-bindings - 2.1.0].
+08:27:54[Scripting][verbose]-Plugin [Timeless And Classics Guns BP] - promoted [@minecraft/server-bindings] from [2.9.0] to [2.12.0] requested by [@minecraft/server - 2.9.0].
+08:27:54[Scripting][verbose]-Plugin [Timeless And Classics Guns BP] - promoted [@minecraft/server-bindings] from [2.0.0] to [2.12.0] requested by [@minecraft/server - 2.0.0].
+08:27:54[Scripting][verbose]-Plugin [Timeless And Classics Guns BP] - promoted [@minecraft/server-ui] from [2.1.0] to [2.4.0] requested by [Timeless And Classics Guns BP - 1.0.0].
+08:28:21[Animation][inform]-/storage/emulated/0/Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/TimelessAn(1)/animations/tacg_ans/common.json | animations | animation.tacg_ans.empty | bones | json node:
+{}
+08:28:21[Animation][inform]-/storage/emulated/0/Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/TimelessAn(1)/animations/tacg_ans/common.json | animations | animation.tacg_ans.empty | bones | node names found:
+:[a-zA-Z0-9_.-]+
+08:28:21[Animation][inform]-/storage/emulated/0/Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/TimelessAn(1)/animations/tacg_ans/common.json | animations | animation.tacg_ans.empty | bones | valid options:
+:[a-zA-Z0-9_.-]+
+08:28:21[Animation][error]-/storage/emulated/0/Android/data/com.mojang.minecraftpe/files/games/com.mojang/resource_packs/TimelessAn(1)/animations/tacg_ans/common.json | animations | animation.tacg_ans.empty | bones | Required child [a-zA-Z0-9_.-]+ not found
+08:28:41[Effects][error]-attachables/tacz/scarl_emp.json | Entity .json 'attachables/tacz/scarl_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/mp5.json | Entity .json 'attachables/tacz/mp5.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/vector_emp.json | Entity .json 'attachables/tacz/vector_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/g17_emp.json | Entity .json 'attachables/tacz/g17_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/rpg.json | Entity .json 'attachables/tacz/rpg.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/aa12.json | Entity .json 'attachables/tacz/aa12.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/tacz_deagle.json | Entity .json 'attachables/tacz/tacz_deagle.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/mp5_emp.json | Entity .json 'attachables/tacz/mp5_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/scarh_emp.json | Entity .json 'attachables/tacz/scarh_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/rpg_emp.json | Entity .json 'attachables/tacz/rpg_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/p90.json | Entity .json 'attachables/tacz/p90.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/tacz_deagle_emp.json | Entity .json 'attachables/tacz/tacz_deagle_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/scarh.json | Entity .json 'attachables/tacz/scarh.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/tacz_awp.json | Entity .json 'attachables/tacz/tacz_awp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/m16_emp.json | Entity .json 'attachables/tacz/m16_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/tacz_awp_emp.json | Entity .json 'attachables/tacz/tacz_awp_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/hk416.json | Entity .json 'attachables/tacz/hk416.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/vector.json | Entity .json 'attachables/tacz/vector.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/g17.json | Entity .json 'attachables/tacz/g17.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/m16.json | Entity .json 'attachables/tacz/m16.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/hk416_emp.json | Entity .json 'attachables/tacz/hk416_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/p90_emp.json | Entity .json 'attachables/tacz/p90_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/m16a1_emp.json | Entity .json 'attachables/tacz/m16a1_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/g3.json | Entity .json 'attachables/tacz/g3.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/aa12_emp.json | Entity .json 'attachables/tacz/aa12_emp.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/scarl.json | Entity .json 'attachables/tacz/scarl.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/m16a1.json | Entity .json 'attachables/tacz/m16a1.json' referenced particle 'krep:nothin' that doesn't exist
+08:28:41[Effects][error]-attachables/tacz/g3_emp.json | Entity .json 'attachables/tacz/g3_emp.json' referenced particle 'krep:nothin' that doesn't exist
